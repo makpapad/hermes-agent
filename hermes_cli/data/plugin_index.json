@@ -63,6 +63,18 @@
       "capabilities": ["tools"],
       "api_version": 1,
       "added_at": "2026-08-12"
+    },
+    {
+      "name": "model-router-ui",
+      "description": "Visual editor for time-based model routing in Hermes Agent — sidebar page + status chip showing live active model (peak/off-peak switching).",
+      "author": "makpapad",
+      "tags": ["model", "routing", "cost-saving", "desktop", "ui"],
+      "repo": "makpapad/hermes-model-router-ui",
+      "ref": "master",
+      "homepage": "https://github.com/makpapad/hermes-model-router-ui",
+      "capabilities": ["dashboard", "tools"],
+      "api_version": 1,
+      "added_at": "2026-08-19"
     }
   ]
 }
